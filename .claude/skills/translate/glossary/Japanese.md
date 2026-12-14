@@ -21,7 +21,7 @@ grounding decisions only; family-wide mechanics live in `l10n/languages/Japanese
 | dormant | 休眠 | vanilla `DormantCompInactive` |
 | variants (of a casket) | 派生型 | coined |
 | something else (casket exhausted message) | 別の対象 | replaces 別の鉱物; caskets are not minerals |
-| disabled in mod settings | MOD設定で無効化されている | MOD設定 as in the Workshop file |
+| disabled in mod settings | Mod 設定で無効化されている | Core Keyed `ModSettings` is `Mod 設定`, with the space; the Workshop file says the same |
 | Any mineral (tuning row, `AnyMineral`) | あらゆる鉱物 | Vanilla "Any <noun>" pattern: `AutomaticPauseMode_AnyLetter` あらゆる通知, `AutomaticPauseMode_AnyThreat` あらゆる脅威 (`AnyWorker` 作業者(誰でも) is a different shape); reads as "調整: あらゆる鉱物" in the gizmo slot. Quoted with ASCII `"..."` where named in the settings label and Workshop bullets (UI-command slot, per `l10n/languages/Japanese.md`) |
 
 ## Other decisions
