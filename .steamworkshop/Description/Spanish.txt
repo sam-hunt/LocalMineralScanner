@@ -23,8 +23,8 @@ Perfecto para ese momento crítico en el que te quedas sin componentes, para los
 [h1]Compatibilidad[/h1]
 [list]
 [*]Solo requiere RimWorld 1.6 o posterior. Sin DLC, sin Harmony
-[*]Seguro de añadir a partidas existentes
-[*]Seguro de quitar una vez desarmados todos los escáneres (solo unos pocos errores puntuales en rojo la siguiente vez que cargues)
+[*]Se puede añadir sin riesgo a partidas existentes
+[*]Se puede quitar sin riesgo una vez desarmados todos los escáneres (solo unos pocos errores puntuales en rojo la siguiente vez que cargues)
 [/list]
 
 [hr][/hr]
